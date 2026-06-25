@@ -70,6 +70,8 @@ type NotificationType = {
     duration?: number;
 };
 
+// BUENAS ESTE ES EL CODIGO FUENTE DEL WIDGET
+
 export default function App() {
     const [IdTramite, setIdTramite] = React.useState<string>('');
     const [Tramite, setTramite] = React.useState<CRMRecordModule | null>(null);
