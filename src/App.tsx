@@ -71,6 +71,7 @@ type NotificationType = {
 };
 
 // BUENAS ESTE ES EL CODIGO FUENTE DEL WIDGET
+// en nueva rama
 
 export default function App() {
     const [IdTramite, setIdTramite] = React.useState<string>('');
